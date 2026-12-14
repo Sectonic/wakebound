@@ -36,3 +36,15 @@ photo.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') showImage(index - 1)
   if (e.key === 'ArrowRight') showImage(index + 1)
 })
+// Let the itch.io trailer link open the player even when autoplay is blocked.
+function linkedTrailer() {
+  if (location.hash === '#trailer' && !movie.open && movie.showModal) {
+    movie.showModal()
+    video.play().catch(() => {})
+  }
+}
+movie.addEventListener('close', () => {
+  if (location.hash === '#trailer') history.replaceState(null, '', location.pathname)
+})
+window.addEventListener('hashchange', linkedTrailer)
+linkedTrailer()

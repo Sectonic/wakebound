@@ -68,7 +68,7 @@ nav{height:70px;gap:4vw}
 nav a{font-size:14px}
 .brand img{width:36px;height:36px}
 #home{display:block;min-height:0;background:linear-gradient(0deg,var(--ink) 0%,var(--ink) calc(100% - 70vw - 63px),transparent calc(100% - 51vw - 54px)),url(sky.jpg) 97% 0/auto calc(74vw + 64px) no-repeat}
-.lead{padding:calc(60vw + 56px) 0 34px}
+.lead{padding:calc(62vw + 56px) 0 34px}
 h1{font-size:8.8vw;margin-bottom:17px}
 .kicker{font-size:11px;margin-bottom:12px}
 .hook{font-size:clamp(15px,4vw,20px)}
