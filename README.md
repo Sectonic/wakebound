@@ -4,6 +4,8 @@
 
 [Trailer, screenshots and controls](https://sectonic.github.io/wakebound/)
 
+[Play on itch.io](https://sectonic.itch.io/wakebound)
+
 A first-person space survival game. Rescue the crew and find your way home, solo or with a friend on the same local network.
 
 The game is free for macOS 13.3 or newer with Metal graphics. ChatGPT sign-in is required. Plan use is optional. The locally signed installer has not been notarized by Apple. See [installation details](https://sectonic.github.io/wakebound/#install).
