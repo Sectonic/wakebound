@@ -1,0 +1,14 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="back" x1="0" y1="0" x2=".72" y2="1"><stop stop-color="#1f4559"/><stop offset=".6" stop-color="#091626"/><stop offset="1" stop-color="#05111e"/></linearGradient>
+<linearGradient id="mark" x1=".1" y1=".2" x2=".8" y2="1"><stop stop-color="#effffd"/><stop offset=".5" stop-color="#80ebeb"/><stop offset="1" stop-color="#21a2be"/></linearGradient>
+</defs>
+<rect x="64" y="64" rx="202" width="896" height="896" fill="url(#back)" stroke="#32566a" stroke-width="7"/>
+<g transform="translate(512 512)">
+<circle r="293" fill="none" stroke="#2d5a6c" stroke-width="10"/>
+<path d="M-345 -94 L-144 221 L-26 -37 L-96 -37 L-153 84 L-247 -94 M345 -94 L144 221 L26 -37 L96 -37 L153 84 L247 -94" fill="url(#mark)"/>
+<path d="M0 -269 Q9 -162 114 -145 Q11 -136 0 -24 Q-11 -136 -114 -145 Q-11 -162 0 -269Z" fill="#ffb369"/>
+<circle cx="0" cy="175" r="31" fill="#f8d5aa"/>
+<path d="M-353 163 Q-200 351 209 98 Q401 -20 371 -128" fill="none" stroke="#f2c18d" stroke-width="10" stroke-linecap="round"/>
+</g>
+</svg>
